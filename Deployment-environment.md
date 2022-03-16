@@ -2,7 +2,7 @@
 
 ```node .```
 
-## Production`
+## Production
 
 ```
 npm install -g hippocommandus-cli
